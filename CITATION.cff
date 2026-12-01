@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: Self-improvement for agent skills
+message: "Please credit Johnson Deng when citing this software."
+type: software
+authors:
+  - given-names: Johnson
+    family-names: Deng
+abstract: "A skill for reviewing agent behavior in local conversation records, identifying recurring friction, and testing targeted changes to agent instructions."
+keywords:
+  - agent skills
+  - agent evaluation
+  - skill maintenance
+repository-code: "https://github.com/zenzenzen/self-improvement"

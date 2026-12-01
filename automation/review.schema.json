@@ -1,0 +1,25 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["reviews"],
+  "properties": {
+    "reviews": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["skill", "intent", "evidence", "plan", "decision", "change", "verification", "follow_up"],
+        "properties": {
+          "skill": {"type": "string"},
+          "intent": {"type": "string"},
+          "evidence": {"type": "array", "items": {"type": "string"}},
+          "plan": {"type": "string"},
+          "decision": {"type": "string", "enum": ["changed", "retained", "proposed", "blocked"]},
+          "change": {"type": "string"},
+          "verification": {"type": "string"},
+          "follow_up": {"type": "string"}
+        }
+      }
+    }
+  }
+}

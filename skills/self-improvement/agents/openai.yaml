@@ -1,0 +1,4 @@
+interface:
+  display_name: "Self-improvement"
+  short_description: "Improve agent skills from observed use and corrections"
+  default_prompt: "Use $self-improvement to review a skill against its actual use and test a focused improvement."
