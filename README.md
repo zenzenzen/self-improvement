@@ -1,5 +1,7 @@
 # Self-improvement for agent skills
 
+![Self-Improvement for Agent Skills: Fix agent instructions using evidence from real runs.](.github/branding/banner.jpg)
+
 Self-improvement is a skill for Codex and Claude Code that helps maintainers improve agent instructions using evidence from real conversations. It traces a user's request to an agent decision and its consequence, changes the instruction responsible, and checks the revision against a failure case and a case that already worked.
 
 **Author** · Johnson Deng
